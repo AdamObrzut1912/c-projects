@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CItyLeague.Runner")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+81882e3a36a02d1fc8aeb79952dfa2daa4840e2f")]
 [assembly: System.Reflection.AssemblyProductAttribute("CItyLeague.Runner")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CItyLeague.Runner")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -2,3 +2,16 @@ C:\Users\obrzu\Desktop\c#\CityLeague\CityLeague.Core\obj\Debug\net10.0\CityLeagu
 C:\Users\obrzu\Desktop\c#\CityLeague\CityLeague.Core\obj\Debug\net10.0\CityLeague.Core.AssemblyInfoInputs.cache
 C:\Users\obrzu\Desktop\c#\CityLeague\CityLeague.Core\obj\Debug\net10.0\CityLeague.Core.AssemblyInfo.cs
 C:\Users\obrzu\Desktop\c#\CityLeague\CityLeague.Core\obj\Debug\net10.0\CityLeague.Core.csproj.CoreCompileInputs.cache
+C:\Users\obrzu\Desktop\c# projects\CityLeague\CityLeague.Core\bin\Debug\net10.0\CityLeague.Core.deps.json
+C:\Users\obrzu\Desktop\c# projects\CityLeague\CityLeague.Core\bin\Debug\net10.0\CityLeague.Core.dll
+C:\Users\obrzu\Desktop\c# projects\CityLeague\CityLeague.Core\bin\Debug\net10.0\CityLeague.Core.pdb
+C:\Users\obrzu\Desktop\c# projects\CityLeague\CityLeague.Core\obj\Debug\net10.0\CityLeague.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\obrzu\Desktop\c# projects\CityLeague\CityLeague.Core\obj\Debug\net10.0\CityLeague.Core.AssemblyInfoInputs.cache
+C:\Users\obrzu\Desktop\c# projects\CityLeague\CityLeague.Core\obj\Debug\net10.0\CityLeague.Core.AssemblyInfo.cs
+C:\Users\obrzu\Desktop\c# projects\CityLeague\CityLeague.Core\obj\Debug\net10.0\CityLeague.Core.csproj.CoreCompileInputs.cache
+C:\Users\obrzu\Desktop\c# projects\CityLeague\CityLeague.Core\obj\Debug\net10.0\CityLeague.Core.sourcelink.json
+C:\Users\obrzu\Desktop\c# projects\CityLeague\CityLeague.Core\obj\Debug\net10.0\CityLeague.Core.dll
+C:\Users\obrzu\Desktop\c# projects\CityLeague\CityLeague.Core\obj\Debug\net10.0\refint\CityLeague.Core.dll
+C:\Users\obrzu\Desktop\c# projects\CityLeague\CityLeague.Core\obj\Debug\net10.0\CityLeague.Core.pdb
+C:\Users\obrzu\Desktop\c# projects\CityLeague\CityLeague.Core\obj\Debug\net10.0\ref\CityLeague.Core.dll
+C:\Users\obrzu\Desktop\c# projects\CityLeague\CityLeague.Core\obj\Debug\net10.0\CityLeag.0187186F.Up2Date
