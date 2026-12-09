@@ -1,0 +1,4 @@
+C:\Users\obrzu\Desktop\c#\CityLeague\CityLeague.Core\obj\Debug\net10.0\CityLeague.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\obrzu\Desktop\c#\CityLeague\CityLeague.Core\obj\Debug\net10.0\CityLeague.Core.AssemblyInfoInputs.cache
+C:\Users\obrzu\Desktop\c#\CityLeague\CityLeague.Core\obj\Debug\net10.0\CityLeague.Core.AssemblyInfo.cs
+C:\Users\obrzu\Desktop\c#\CityLeague\CityLeague.Core\obj\Debug\net10.0\CityLeague.Core.csproj.CoreCompileInputs.cache

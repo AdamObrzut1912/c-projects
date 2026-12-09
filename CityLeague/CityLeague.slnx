@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CityLeague.Core/CityLeague.Core.csproj" />
+  <Project Path="CItyLeague.Runner/CItyLeague.Runner.csproj" />
+</Solution>
