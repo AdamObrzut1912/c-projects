@@ -8,23 +8,23 @@
     "net10.0": []
   },
   "packageFolders": {
-    "C:\\Users\\obrzu\\.nuget\\packages\\": {},
+    "C:\\Users\\Adam\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\obrzu\\Desktop\\c# projects\\CityLeague\\CityLeague.Core\\CityLeague.Core.csproj",
+      "projectUniqueName": "C:\\Users\\Adam\\source\\repos\\c-projects\\CityLeague\\CityLeague.Core\\CityLeague.Core.csproj",
       "projectName": "CityLeague.Core",
-      "projectPath": "C:\\Users\\obrzu\\Desktop\\c# projects\\CityLeague\\CityLeague.Core\\CityLeague.Core.csproj",
-      "packagesPath": "C:\\Users\\obrzu\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\obrzu\\Desktop\\c# projects\\CityLeague\\CityLeague.Core\\obj\\",
+      "projectPath": "C:\\Users\\Adam\\source\\repos\\c-projects\\CityLeague\\CityLeague.Core\\CityLeague.Core.csproj",
+      "packagesPath": "C:\\Users\\Adam\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Adam\\source\\repos\\c-projects\\CityLeague\\CityLeague.Core\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\obrzu\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\Adam\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -74,7 +74,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.403/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",

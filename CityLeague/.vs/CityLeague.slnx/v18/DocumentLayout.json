@@ -1,30 +1,30 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\obrzu\\Desktop\\c# projects\\CityLeague\\",
+  "WorkspaceRootPath": "C:\\Users\\Adam\\source\\repos\\c-projects\\CityLeague\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4B932B1D-6C03-A03F-6A49-A6D35BD1880A}|CityLeague.Core\\CityLeague.Core.csproj|c:\\users\\obrzu\\desktop\\c# projects\\cityleague\\cityleague.core\\league.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{9FDF5504-DA29-6B81-C4EE-8BB8C183B975}|CItyLeague.Runner\\CItyLeague.Runner.csproj|c:\\users\\adam\\source\\repos\\c-projects\\cityleague\\cityleague.runner\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FDF5504-DA29-6B81-C4EE-8BB8C183B975}|CItyLeague.Runner\\CItyLeague.Runner.csproj|solutionrelative:cityleague.runner\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B932B1D-6C03-A03F-6A49-A6D35BD1880A}|CityLeague.Core\\CityLeague.Core.csproj|c:\\users\\adam\\source\\repos\\c-projects\\cityleague\\cityleague.core\\league.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4B932B1D-6C03-A03F-6A49-A6D35BD1880A}|CityLeague.Core\\CityLeague.Core.csproj|solutionrelative:cityleague.core\\league.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4B932B1D-6C03-A03F-6A49-A6D35BD1880A}|CityLeague.Core\\CityLeague.Core.csproj|c:\\users\\obrzu\\desktop\\c# projects\\cityleague\\cityleague.core\\volleyballleague.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4B932B1D-6C03-A03F-6A49-A6D35BD1880A}|CityLeague.Core\\CityLeague.Core.csproj|c:\\users\\adam\\source\\repos\\c-projects\\cityleague\\cityleague.core\\volleyballleague.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4B932B1D-6C03-A03F-6A49-A6D35BD1880A}|CityLeague.Core\\CityLeague.Core.csproj|solutionrelative:cityleague.core\\volleyballleague.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4B932B1D-6C03-A03F-6A49-A6D35BD1880A}|CityLeague.Core\\CityLeague.Core.csproj|c:\\users\\obrzu\\desktop\\c# projects\\cityleague\\cityleague.core\\basketballleague.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4B932B1D-6C03-A03F-6A49-A6D35BD1880A}|CityLeague.Core\\CityLeague.Core.csproj|solutionrelative:cityleague.core\\basketballleague.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4B932B1D-6C03-A03F-6A49-A6D35BD1880A}|CityLeague.Core\\CityLeague.Core.csproj|c:\\users\\obrzu\\desktop\\c# projects\\cityleague\\cityleague.core\\footballleague.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4B932B1D-6C03-A03F-6A49-A6D35BD1880A}|CityLeague.Core\\CityLeague.Core.csproj|solutionrelative:cityleague.core\\footballleague.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4B932B1D-6C03-A03F-6A49-A6D35BD1880A}|CityLeague.Core\\CityLeague.Core.csproj|c:\\users\\obrzu\\desktop\\c# projects\\cityleague\\cityleague.core\\tablerow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4B932B1D-6C03-A03F-6A49-A6D35BD1880A}|CityLeague.Core\\CityLeague.Core.csproj|c:\\users\\adam\\source\\repos\\c-projects\\cityleague\\cityleague.core\\tablerow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4B932B1D-6C03-A03F-6A49-A6D35BD1880A}|CityLeague.Core\\CityLeague.Core.csproj|solutionrelative:cityleague.core\\tablerow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9FDF5504-DA29-6B81-C4EE-8BB8C183B975}|CItyLeague.Runner\\CItyLeague.Runner.csproj|c:\\users\\obrzu\\desktop\\c# projects\\cityleague\\cityleague.runner\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9FDF5504-DA29-6B81-C4EE-8BB8C183B975}|CItyLeague.Runner\\CItyLeague.Runner.csproj|solutionrelative:cityleague.runner\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4B932B1D-6C03-A03F-6A49-A6D35BD1880A}|CityLeague.Core\\CityLeague.Core.csproj|c:\\users\\adam\\source\\repos\\c-projects\\cityleague\\cityleague.core\\footballleague.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B932B1D-6C03-A03F-6A49-A6D35BD1880A}|CityLeague.Core\\CityLeague.Core.csproj|solutionrelative:cityleague.core\\footballleague.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B932B1D-6C03-A03F-6A49-A6D35BD1880A}|CityLeague.Core\\CityLeague.Core.csproj|c:\\users\\adam\\source\\repos\\c-projects\\cityleague\\cityleague.core\\basketballleague.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B932B1D-6C03-A03F-6A49-A6D35BD1880A}|CityLeague.Core\\CityLeague.Core.csproj|solutionrelative:cityleague.core\\basketballleague.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,7 +34,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -42,77 +42,80 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Adam\\source\\repos\\c-projects\\CityLeague\\CItyLeague.Runner\\Program.cs",
+              "RelativeDocumentMoniker": "CItyLeague.Runner\\Program.cs",
+              "ToolTip": "C:\\Users\\Adam\\source\\repos\\c-projects\\CityLeague\\CItyLeague.Runner\\Program.cs",
+              "RelativeToolTip": "CItyLeague.Runner\\Program.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAiwGcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:31:05.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "VolleyballLeague.cs",
-              "DocumentMoniker": "C:\\Users\\obrzu\\Desktop\\c# projects\\CityLeague\\CityLeague.Core\\VolleyballLeague.cs",
+              "DocumentMoniker": "C:\\Users\\Adam\\source\\repos\\c-projects\\CityLeague\\CityLeague.Core\\VolleyballLeague.cs",
               "RelativeDocumentMoniker": "CityLeague.Core\\VolleyballLeague.cs",
-              "ToolTip": "C:\\Users\\obrzu\\Desktop\\c# projects\\CityLeague\\CityLeague.Core\\VolleyballLeague.cs",
+              "ToolTip": "C:\\Users\\Adam\\source\\repos\\c-projects\\CityLeague\\CityLeague.Core\\VolleyballLeague.cs",
               "RelativeToolTip": "CityLeague.Core\\VolleyballLeague.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAACXAAAAAAAAAA==",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAcwCAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-08T18:55:39.316Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "BasketballLeague.cs",
-              "DocumentMoniker": "C:\\Users\\obrzu\\Desktop\\c# projects\\CityLeague\\CityLeague.Core\\BasketballLeague.cs",
-              "RelativeDocumentMoniker": "CityLeague.Core\\BasketballLeague.cs",
-              "ToolTip": "C:\\Users\\obrzu\\Desktop\\c# projects\\CityLeague\\CityLeague.Core\\BasketballLeague.cs",
-              "RelativeToolTip": "CityLeague.Core\\BasketballLeague.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T18:50:44.483Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "FootballLeague.cs",
-              "DocumentMoniker": "C:\\Users\\obrzu\\Desktop\\c# projects\\CityLeague\\CityLeague.Core\\FootballLeague.cs",
-              "RelativeDocumentMoniker": "CityLeague.Core\\FootballLeague.cs",
-              "ToolTip": "C:\\Users\\obrzu\\Desktop\\c# projects\\CityLeague\\CityLeague.Core\\FootballLeague.cs",
-              "RelativeToolTip": "CityLeague.Core\\FootballLeague.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T18:36:03.703Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "League.cs",
-              "DocumentMoniker": "C:\\Users\\obrzu\\Desktop\\c# projects\\CityLeague\\CityLeague.Core\\League.cs",
+              "DocumentMoniker": "C:\\Users\\Adam\\source\\repos\\c-projects\\CityLeague\\CityLeague.Core\\League.cs",
               "RelativeDocumentMoniker": "CityLeague.Core\\League.cs",
-              "ToolTip": "C:\\Users\\obrzu\\Desktop\\c# projects\\CityLeague\\CityLeague.Core\\League.cs",
+              "ToolTip": "C:\\Users\\Adam\\source\\repos\\c-projects\\CityLeague\\CityLeague.Core\\League.cs",
               "RelativeToolTip": "CityLeague.Core\\League.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAgwBQAAAAlAAAAAAAAAA==",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAIwFsAAABJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-08T18:34:21.448Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "TableRow.cs",
-              "DocumentMoniker": "C:\\Users\\obrzu\\Desktop\\c# projects\\CityLeague\\CityLeague.Core\\TableRow.cs",
+              "DocumentMoniker": "C:\\Users\\Adam\\source\\repos\\c-projects\\CityLeague\\CityLeague.Core\\TableRow.cs",
               "RelativeDocumentMoniker": "CityLeague.Core\\TableRow.cs",
-              "ToolTip": "C:\\Users\\obrzu\\Desktop\\c# projects\\CityLeague\\CityLeague.Core\\TableRow.cs",
+              "ToolTip": "C:\\Users\\Adam\\source\\repos\\c-projects\\CityLeague\\CityLeague.Core\\TableRow.cs",
               "RelativeToolTip": "CityLeague.Core\\TableRow.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABNAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T18:32:50.656Z"
+              "WhenOpened": "2026-12-08T18:32:50.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FootballLeague.cs",
+              "DocumentMoniker": "C:\\Users\\Adam\\source\\repos\\c-projects\\CityLeague\\CityLeague.Core\\FootballLeague.cs",
+              "RelativeDocumentMoniker": "CityLeague.Core\\FootballLeague.cs",
+              "ToolTip": "C:\\Users\\Adam\\source\\repos\\c-projects\\CityLeague\\CityLeague.Core\\FootballLeague.cs",
+              "RelativeToolTip": "CityLeague.Core\\FootballLeague.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:36:03.703Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\obrzu\\Desktop\\c# projects\\CityLeague\\CItyLeague.Runner\\Program.cs",
-              "RelativeDocumentMoniker": "CItyLeague.Runner\\Program.cs",
-              "ToolTip": "C:\\Users\\obrzu\\Desktop\\c# projects\\CityLeague\\CItyLeague.Runner\\Program.cs",
-              "RelativeToolTip": "CItyLeague.Runner\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "BasketballLeague.cs",
+              "DocumentMoniker": "C:\\Users\\Adam\\source\\repos\\c-projects\\CityLeague\\CityLeague.Core\\BasketballLeague.cs",
+              "RelativeDocumentMoniker": "CityLeague.Core\\BasketballLeague.cs",
+              "ToolTip": "C:\\Users\\Adam\\source\\repos\\c-projects\\CityLeague\\CityLeague.Core\\BasketballLeague.cs",
+              "RelativeToolTip": "CityLeague.Core\\BasketballLeague.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T18:31:05.404Z"
+              "WhenOpened": "2026-12-08T18:50:44.483Z"
             }
           ]
         }
